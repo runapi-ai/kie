@@ -1,0 +1,10 @@
+{
+  "name": "kie",
+  "version": "0.1.0",
+  "description": "RunAPI KIE skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
+  "skills": [
+    {
+      "path": "skills/kie/SKILL.md"
+    }
+  ]
+}
